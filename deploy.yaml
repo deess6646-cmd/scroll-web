@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
       - name: devops-app-c5
-        image: scroll-web:latest
+        image: deena6646/scroll-web:latest
         ports:
         - containerPort: 80
 ---
