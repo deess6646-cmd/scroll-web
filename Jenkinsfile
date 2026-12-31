@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     environment {
-        DOCKER_IMAGE = 'scroll-web:latest'
+        DOCKER_IMAGE = 'deena6646/scroll-web:latest'
     }
 
     stages {
